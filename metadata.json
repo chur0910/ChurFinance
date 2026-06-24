@@ -1,0 +1,6 @@
+{
+  "name": "Control de Gastos",
+  "description": "Control de gastos con cotización de Dólar BCV y Binance, reportes mensuales y recordatorios inteligentes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
